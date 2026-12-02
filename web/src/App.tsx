@@ -69,7 +69,7 @@ function Header() {
             </details>
           ))}
           <NavLink to="/about" className="whitespace-nowrap text-sm text-ivory/90 hover:text-gold-light">데이터·방법</NavLink>
-          <a href="https://raspos.github.io/databrew/" target="_blank" rel="noopener noreferrer" className="whitespace-nowrap border-l border-ivory/25 pl-4 text-sm font-medium text-gold-light hover:text-white">
+          <a href="https://databrew.co.kr/" target="_blank" rel="noopener noreferrer" className="whitespace-nowrap border-l border-ivory/25 pl-4 text-sm font-medium text-gold-light hover:text-white">
             databrew ↗
           </a>
         </nav>
@@ -89,7 +89,7 @@ function Header() {
             </details>
           ))}
           <NavLink to="/about" onClick={closeMenu} className="block py-3 text-sm text-ivory/90">데이터·방법</NavLink>
-          <a href="https://raspos.github.io/databrew/" target="_blank" rel="noopener noreferrer" onClick={closeMenu} className="block py-3 text-sm font-medium text-gold-light">databrew ↗</a>
+          <a href="https://databrew.co.kr/" target="_blank" rel="noopener noreferrer" onClick={closeMenu} className="block py-3 text-sm font-medium text-gold-light">databrew ↗</a>
         </nav>
       )}
     </header>
@@ -102,7 +102,7 @@ function Footer() {
       <div className="mx-auto max-w-6xl px-4 py-8 text-xs leading-relaxed text-charcoal-soft sm:px-6">
         <p>databrew SPORTS · 메이저의 공식 — 기록: 위키백과(CC BY-SA 4.0) · 생년월일: 위키데이터 · 사진: 위키미디어 공용(사진별 표기)</p>
         <div className="mt-3 flex flex-wrap gap-5">
-          <a href="https://raspos.github.io/databrew/" target="_blank" rel="noopener noreferrer" className="font-medium text-green-deep underline underline-offset-2">← databrew 프로젝트 허브</a>
+          <a href="https://databrew.co.kr/" target="_blank" rel="noopener noreferrer" className="font-medium text-green-deep underline underline-offset-2">← databrew 프로젝트 허브</a>
           <NavLink to="/about" className="underline underline-offset-2">데이터 출처와 분석 방법</NavLink>
         </div>
       </div>
